@@ -1,0 +1,6 @@
+{
+  "name": "AMOU - Luxury Men's Jewelry",
+  "description": "Premium Chains & Bracelets for Modern Men. Luxury masculine accessories crafted for style and exclusivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["ecommerce", "admin-dashboard", "user-auth"]
+}
